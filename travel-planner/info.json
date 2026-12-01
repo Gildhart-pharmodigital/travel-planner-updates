@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.13.0",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.0.zip",
+  "version": "1.13.1",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.1.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-01",
-  "sha256": "2369c594bf67af7b1eb76f9bd58da0297137dad6c1afa48370fce263c2779200",
-  "size": 686112,
-  "changelog": "<ul><li>The planner can now go on a website that is not WordPress. It runs on a microsite Gildhart hosts for the client, and the client's developer pastes two lines into any page: the planner appears there, as tall as it shows, in the client's page, with every booking and guide link opening in that page. Prices, guidance, notices and reminders all change from the microsite, so the developer does nothing more. Travel Planner &gt; Settings shows the two lines.</li><li>For search engines and AI search, the price list goes in the client's own page (the microsite gives it as plain HTML); where it is there, the planner's frame leaves its own out.</li><li>The calendar's month name stays on one line on a narrow phone.</li></ul>",
+  "sha256": "ac211c26c1f57718efa1b94892ccc940c08e75030c90a01e3a9359873c191603",
+  "size": 686407,
+  "changelog": "<ul><li>\"Choose your flight date\" now stays inside the planner when the planner sits in a narrow column on a wide screen (a theme's sidebar or a narrow page layout). Before, the button kept a fixed width and spilled past the edge of its box.</li><li>The price list a developer fetches for a website that is not WordPress (<code>?gtp_embed=prices</code>) now tells the site's manager, signed in, that it is empty until the planner is switched on. Before, it was a blank page that could not be told from a fault. Everyone else, a developer included, still gets nothing until switch-on, and that empty answer is no longer kept by a cache.</li></ul>",
   "revoked": []
 }
