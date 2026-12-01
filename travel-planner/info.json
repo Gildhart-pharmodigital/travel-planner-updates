@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.12.1",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.12.1.zip",
+  "version": "1.13.0",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.0.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-11-26",
-  "sha256": "daa998fbf5b641c724f60fd0c2841eca1f792f8c45c41210573c68ee54592bf0",
-  "size": 681174,
-  "changelog": "<ul><li>The calendar's month name now opens the next twelve months as a grid: a flight months away is three taps (open the calendar, its month, its day) rather than tapping \"next month\" over and over.</li><li>On a phone, the calendar now opens wholly in sight, clear of the booking bar pinned to the foot of the screen.</li><li>On a phone, the price list keeps its own layout in themes that label every table cell (on Ealing it read \"Course £45 a dose\"): no theme's labels, nothing past the panel's edge, and each price stays on one line with \"a dose\".</li></ul>",
+  "released": "2026-12-01",
+  "sha256": "2369c594bf67af7b1eb76f9bd58da0297137dad6c1afa48370fce263c2779200",
+  "size": 686112,
+  "changelog": "<ul><li>The planner can now go on a website that is not WordPress. It runs on a microsite Gildhart hosts for the client, and the client's developer pastes two lines into any page: the planner appears there, as tall as it shows, in the client's page, with every booking and guide link opening in that page. Prices, guidance, notices and reminders all change from the microsite, so the developer does nothing more. Travel Planner &gt; Settings shows the two lines.</li><li>For search engines and AI search, the price list goes in the client's own page (the microsite gives it as plain HTML); where it is there, the planner's frame leaves its own out.</li><li>The calendar's month name stays on one line on a narrow phone.</li></ul>",
   "revoked": []
 }
