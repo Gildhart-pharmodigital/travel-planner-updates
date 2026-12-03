@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.13.1",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.1.zip",
+  "version": "1.13.2",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.2.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-01",
-  "sha256": "ac211c26c1f57718efa1b94892ccc940c08e75030c90a01e3a9359873c191603",
-  "size": 686407,
-  "changelog": "<ul><li>\"Choose your flight date\" now stays inside the planner when the planner sits in a narrow column on a wide screen (a theme's sidebar or a narrow page layout). Before, the button kept a fixed width and spilled past the edge of its box.</li><li>The price list a developer fetches for a website that is not WordPress (<code>?gtp_embed=prices</code>) now tells the site's manager, signed in, that it is empty until the planner is switched on. Before, it was a blank page that could not be told from a fault. Everyone else, a developer included, still gets nothing until switch-on, and that empty answer is no longer kept by a cache.</li></ul>",
+  "released": "2026-12-03",
+  "sha256": "1eee354d1a76a2d8d9a71382fb9d28fefd499a8c4181cdb51c0ebe2ce816fa8b",
+  "size": 686590,
+  "changelog": "<ul><li>The planner's and guides' small print is now easier to read: the notices line under the search box, the price list's note, the source and credit line, the notices list's source, and a guide's vaccine notes, \"where\" line, disclaimer and other-guides line are all at least 16px (they were 13 to 15px). Labels in capitals stay as they are.</li><li>Travel Planner &gt; Email: once Brevo finds the domain's own DMARC record, the screen says to keep it as it is, rather than showing Brevo's suggested record (p=none). Before, someone copying the records could have swapped a stricter policy (Chislehurst's p=quarantine) for Brevo's weaker one. A domain with no DMARC record still sees the one Brevo suggests.</li></ul>",
   "revoked": []
 }
