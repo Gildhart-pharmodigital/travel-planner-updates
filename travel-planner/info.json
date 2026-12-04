@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.14.1",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.14.1.zip",
+  "version": "1.15.0",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.0.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-04",
-  "sha256": "793191fd3d42677290f7474e4cd20acf6c789f761fd5025cab06cd5a4bc406dc",
-  "size": 688833,
-  "changelog": "<ul><li>\"Check again\" in Dashboard &gt; Updates (Network Admin &gt; Updates on a multisite) now always reads Gildhart's update file afresh, so a new release shows at once. Before, WordPress checks plugins there at most once a minute: a click within a minute of the screen opening asked nobody, and the site kept the copy of the file it reads every six hours, so a release out for minutes could not be found. Automatic updates were never affected.</li></ul>",
+  "sha256": "bb666e602ae27a8760faf477ab9157ef6f86e6571f6a2a267ae698e7aa64e7ea",
+  "size": 694605,
+  "changelog": "<ul><li>The emails a visitor gets (the confirmation that a reminder is set, the reminder itself and \"You asked to hear from us\") now come in the pharmacy's own brand: its logo at the top, its colours for the heading, the button and a strip under the logo, the trip in a box, a \"Book a travel consultation\" button in place of a long address, the numbers to call, and the cancel and unsubscribe links as short words in small print. The words are the same as before.</li><li>Travel Planner &gt; Settings &gt; \"Emails to visitors\": a logo for emails (a PNG, JPEG, GIF or WebP from the Media Library; not an SVG, which Gmail and Outlook do not show), whether it sits on white or on the email colour, and the email's two colours. Left empty, the emails use the site's own logo, or the pharmacy's name, and the planner's colours. \"See\" links there show each email as a visitor gets it, for a made-up trip.</li><li>The Brevo test email (Travel Planner &gt; Email) arrives in the same brand.</li></ul>",
   "revoked": []
 }
