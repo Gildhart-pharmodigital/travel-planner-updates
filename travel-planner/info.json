@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.14.0",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.14.0.zip",
+  "version": "1.14.1",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.14.1.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-04",
-  "sha256": "04292c931ab97430906e0f9cbf8f25504532e81fd741d439a0f4793b0245a138",
-  "size": 688569,
-  "changelog": "<ul><li>A pharmacy with more than one branch can give up to three numbers to call, each named by its branch (Travel Planner &gt; Settings &gt; Phone). Each call button then says which branch it rings, such as \"Call Pontarddulais 01792 882243\" and \"Call Killay 01792 202471\". This applies wherever the planner offers a call: a country's card, the end of the price list where there is no booking, a country guide, the words for readers that run no script, and the reminder (\"Or call Pontarddulais … or Killay …\").</li><li>On a phone, with more than one number, the bar pinned to the foot of the screen gives the booking its own row, and the numbers share the row below, each branch's name over its number.</li><li>A pharmacy with one number sees no change: no branch name is needed, and the button still says \"Call\" and the number. Settings saved before 1.14.0 keep their number.</li><li>What is typed as a number must be one (digits, spaces, + ( ) - and at least six digits); anything else is left out. The call itself dials the digits alone.</li></ul>",
+  "sha256": "793191fd3d42677290f7474e4cd20acf6c789f761fd5025cab06cd5a4bc406dc",
+  "size": 688833,
+  "changelog": "<ul><li>\"Check again\" in Dashboard &gt; Updates (Network Admin &gt; Updates on a multisite) now always reads Gildhart's update file afresh, so a new release shows at once. Before, WordPress checks plugins there at most once a minute: a click within a minute of the screen opening asked nobody, and the site kept the copy of the file it reads every six hours, so a release out for minutes could not be found. Automatic updates were never affected.</li></ul>",
   "revoked": []
 }
