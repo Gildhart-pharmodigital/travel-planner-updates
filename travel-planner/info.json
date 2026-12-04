@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.13.2",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.13.2.zip",
+  "version": "1.14.0",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.14.0.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-03",
-  "sha256": "1eee354d1a76a2d8d9a71382fb9d28fefd499a8c4181cdb51c0ebe2ce816fa8b",
-  "size": 686590,
-  "changelog": "<ul><li>The planner's and guides' small print is now easier to read: the notices line under the search box, the price list's note, the source and credit line, the notices list's source, and a guide's vaccine notes, \"where\" line, disclaimer and other-guides line are all at least 16px (they were 13 to 15px). Labels in capitals stay as they are.</li><li>Travel Planner &gt; Email: once Brevo finds the domain's own DMARC record, the screen says to keep it as it is, rather than showing Brevo's suggested record (p=none). Before, someone copying the records could have swapped a stricter policy (Chislehurst's p=quarantine) for Brevo's weaker one. A domain with no DMARC record still sees the one Brevo suggests.</li></ul>",
+  "released": "2026-12-04",
+  "sha256": "04292c931ab97430906e0f9cbf8f25504532e81fd741d439a0f4793b0245a138",
+  "size": 688569,
+  "changelog": "<ul><li>A pharmacy with more than one branch can give up to three numbers to call, each named by its branch (Travel Planner &gt; Settings &gt; Phone). Each call button then says which branch it rings, such as \"Call Pontarddulais 01792 882243\" and \"Call Killay 01792 202471\". This applies wherever the planner offers a call: a country's card, the end of the price list where there is no booking, a country guide, the words for readers that run no script, and the reminder (\"Or call Pontarddulais … or Killay …\").</li><li>On a phone, with more than one number, the bar pinned to the foot of the screen gives the booking its own row, and the numbers share the row below, each branch's name over its number.</li><li>A pharmacy with one number sees no change: no branch name is needed, and the button still says \"Call\" and the number. Settings saved before 1.14.0 keep their number.</li><li>What is typed as a number must be one (digits, spaces, + ( ) - and at least six digits); anything else is left out. The call itself dials the digits alone.</li></ul>",
   "revoked": []
 }
