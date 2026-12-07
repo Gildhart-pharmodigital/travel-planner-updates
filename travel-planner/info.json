@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.15.1",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.1.zip",
+  "version": "1.15.2",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.2.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-07",
-  "sha256": "2a17eef59d09c2e2e81a2edbd0ab625902e4d57ff74338529b20c0e58120535c",
-  "size": 694781,
-  "changelog": "<ul><li>A link that opens the planner at a country (<code>?going=kenya</code>), a chip or a destination card now lands the country's card below a header that the site holds a little way down the window, under its own fixed banner. Before, the planner allowed only for a header at the very top, so on Puri Pharmacy, whose header is fixed at 39px under the site's notice banner and ends at 150px, the card landed at the top of the window, behind the header. Any fixed or sticky header that starts in the top quarter of the window now counts, down to its bottom; a sticky header is still measured where it sticks. The header is measured again as the planner scrolls to the card.</li></ul>",
+  "sha256": "6d68ea0a3c92f68d9a003a1ef6ad70f73b4c68b70265e7485d2df160e93890da",
+  "size": 695094,
+  "changelog": "<ul><li>The price list now stays as drawn on a site whose theme labels the cells of every table on its pages. On Puri Pharmacy the theme's own script, as each page loads, writes a label from a table's first row of headings into each of its cells, counting only the plain cells; the price list starts each row with the vaccine's name, so the labels landed one column off and showed, reading \"Vaccine 2 doses\" and \"Course £52 a dose\". The price list's table now carries the mark that such a script leaves on a table it has done (<code>data-table=\"responsive\"</code>), so it passes the table by, and any label a theme's script still writes into the planner (<code>column-title</code>) is never shown. Puri's own line in its Additional CSS that hid them can come off once 1.15.2 is installed.</li></ul>",
   "revoked": []
 }
