@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.15.0",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.0.zip",
+  "version": "1.15.1",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.1.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-04",
-  "sha256": "bb666e602ae27a8760faf477ab9157ef6f86e6571f6a2a267ae698e7aa64e7ea",
-  "size": 694605,
-  "changelog": "<ul><li>The emails a visitor gets (the confirmation that a reminder is set, the reminder itself and \"You asked to hear from us\") now come in the pharmacy's own brand: its logo at the top, its colours for the heading, the button and a strip under the logo, the trip in a box, a \"Book a travel consultation\" button in place of a long address, the numbers to call, and the cancel and unsubscribe links as short words in small print. The words are the same as before.</li><li>Travel Planner &gt; Settings &gt; \"Emails to visitors\": a logo for emails (a PNG, JPEG, GIF or WebP from the Media Library; not an SVG, which Gmail and Outlook do not show), whether it sits on white or on the email colour, and the email's two colours. Left empty, the emails use the site's own logo, or the pharmacy's name, and the planner's colours. \"See\" links there show each email as a visitor gets it, for a made-up trip.</li><li>The Brevo test email (Travel Planner &gt; Email) arrives in the same brand.</li></ul>",
+  "released": "2026-12-07",
+  "sha256": "2a17eef59d09c2e2e81a2edbd0ab625902e4d57ff74338529b20c0e58120535c",
+  "size": 694781,
+  "changelog": "<ul><li>A link that opens the planner at a country (<code>?going=kenya</code>), a chip or a destination card now lands the country's card below a header that the site holds a little way down the window, under its own fixed banner. Before, the planner allowed only for a header at the very top, so on Puri Pharmacy, whose header is fixed at 39px under the site's notice banner and ends at 150px, the card landed at the top of the window, behind the header. Any fixed or sticky header that starts in the top quarter of the window now counts, down to its bottom; a sticky header is still measured where it sticks. The header is measured again as the planner scrolls to the card.</li></ul>",
   "revoked": []
 }

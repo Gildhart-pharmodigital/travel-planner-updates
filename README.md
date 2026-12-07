@@ -6,7 +6,7 @@ one. Nothing else lives here: the plugin's source, tests and guidance pipeline
 are Gildhart's own.
 
 <!-- latest -->
-**Latest: 1.15.0** (2026-12-04): [gildhart-travel-planner-1.15.0.zip](https://github.com/Gildhart-pharmodigital/travel-planner-updates/raw/main/travel-planner/gildhart-travel-planner-1.15.0.zip)
+**Latest: 1.15.1** (2026-12-07): [gildhart-travel-planner-1.15.1.zip](https://github.com/Gildhart-pharmodigital/travel-planner-updates/raw/main/travel-planner/gildhart-travel-planner-1.15.1.zip)
 <!-- /latest -->
 
 ## Installing it on a site
