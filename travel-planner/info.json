@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.15.3",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.15.3.zip",
+  "version": "1.16.0",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.0.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-07",
-  "sha256": "ba76ccb2aecb49225464f38c1177b0e9f61b9500a7f499c66b512918b49cd216",
-  "size": 695685,
-  "changelog": "<ul><li>Someone who leaves the planner's contacts list by its link is now forgotten in Brevo too, but for their address: Brevo keeps the address alone, marked not to be emailed and on none of the planner's lists, so nobody can email them again by mistake. Their first name, country, travel date and the day they agreed are gone. Before, the contact was taken off the list and blocklisted, but those four stayed (seen on Puri Pharmacy, 7 December 2026).</li><li>Someone who is also on another of the pharmacy's own Brevo lists is still never deleted: they are blocklisted and taken off the planner's list, their trip is emptied, and their first name, which may be the pharmacy's own, stays.</li><li>If Brevo is out of reach part way, what is left is done at the next daily run.</li></ul>",
+  "released": "2026-12-08",
+  "sha256": "26f61866f49fea025a016e08f0450022bfbf5ff698fc14d0b789b7e19248ee7b",
+  "size": 696304,
+  "changelog": "<ul><li>The reminder under a far-off flight date now leads with email, where the pharmacy has email reminders switched on: \"Email me a reminder\" is the first button, filled in the planner's dark colour, and \"Add to my calendar\" and \"Google Calendar\" sit beside it as one smaller, outlined choice. On a phone, email is a full-width button with the two calendars as one row below it. Before, \"Email me\" was the last of three identical outlined buttons. A site without email reminders shows the two calendars as before.</li><li>The reminder's opening words now lead with when it comes: \"Not ready to book? We'll remind you in time. On Tuesday 9 February 2027, eight weeks before you fly, we'll remind you to book your travel consultation. That's in good time: the NHS recommends getting travel health advice at least 4 to 6 weeks before you travel.\" (the day and the weeks are the visitor's own trip). Before, it opened \"Not booking today?\". It still names no vaccine, dose or price.</li><li>The form, its two boxes (the second never ticked for anyone), the emails and the calendar entries are unchanged.</li></ul>",
   "revoked": []
 }
