@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.2",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.2.zip",
+  "version": "1.16.3",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.3.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-09",
-  "sha256": "be687fc1e50beda6fda076541d436898a5e7b045674e826c781ad92f38613fac",
-  "size": 697132,
-  "changelog": "<ul><li>On a website that is not WordPress (the planner framed from its microsite), a card the planner brings into sight now lands below the page's own fixed or sticky header, not under it. Before, a link that opens the planner at a country (<code>?going=kenya</code>) scrolled the client's page to put the card 16px from the top of the window, so on Swansea Travel Clinic, whose header is fixed 16px down and ends at 104px, the trip's heading sat half under the header on a laptop. The header is measured as the planner already measures one on a WordPress client (1.15.1): any fixed or sticky header that starts in the top quarter of the window counts, down to its bottom. Nothing changes on a WordPress client or on the client's side.</li></ul>",
+  "sha256": "076e864b4070882343132374077816ee50774f01144620dd485c2fba65984da8",
+  "size": 696855,
+  "changelog": "<ul><li>A vaccine's note now agrees with its tier. Each vaccine had one sentence on every card, whatever TravelHealthPro lists it under for that country, and two of them said it is for most travellers: typhoid (\"Recommended for most trips to …\") and hepatitis A (\"Recommended for most people going to … who haven't had it before\"). Where a country lists either vaccine for some travellers, its card said \"Some travellers\" above a note that said most: 124 cards, typhoid on 70 countries and hepatitis A on 54 (Thailand's typhoid, seen on two live planners on 9 December 2026). Those 124 notes now read, in our own words: - typhoid: \"Spread through food and water. Worth considering for a longer stay, staying with family or friends, or eating and drinking away from the tourist trail in Thailand.\" (the country's own name on each card) - hepatitis A: \"Worth considering if you haven't had it before, especially for a longer stay, staying with family or friends, or eating and drinking away from the tourist trail. It spreads through food and water.\"</li><li>A country that lists typhoid or hepatitis A for most travellers keeps its note as it was (104 and 144 cards). No other note, tier, certificate or malaria line changes, and the cards keep the day they were read (11 November 2026). The country guides say the same, from the same pack.</li></ul>",
   "revoked": []
 }
