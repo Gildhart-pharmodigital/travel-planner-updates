@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.1",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.1.zip",
+  "version": "1.16.2",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.2.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-09",
-  "sha256": "c9aa40df95dba8f4c6e405dec4c229f6f2f140c3a22dc12b0c08a4024afbd9e1",
-  "size": 696728,
-  "changelog": "<ul><li>The licence line on Travel Planner &gt; Settings now says the same as the Updates note below it. It says \"Each new version installs itself\" only where one will: the site takes Gildhart's updates, WordPress on the site may install updates by itself, and \"Install each new version by itself\" is ticked. Where the host has turned WordPress's own updating off, or the box is unticked, it says \"Each new version waits in Dashboard › Updates to be installed.\" A site that takes no updates from Gildhart is told nothing about installing. Before, it always said \"Each new version installs itself\", even on Malvern Travel Clinic, whose host installs nothing by itself.</li></ul>",
+  "sha256": "be687fc1e50beda6fda076541d436898a5e7b045674e826c781ad92f38613fac",
+  "size": 697132,
+  "changelog": "<ul><li>On a website that is not WordPress (the planner framed from its microsite), a card the planner brings into sight now lands below the page's own fixed or sticky header, not under it. Before, a link that opens the planner at a country (<code>?going=kenya</code>) scrolled the client's page to put the card 16px from the top of the window, so on Swansea Travel Clinic, whose header is fixed 16px down and ends at 104px, the trip's heading sat half under the header on a laptop. The header is measured as the planner already measures one on a WordPress client (1.15.1): any fixed or sticky header that starts in the top quarter of the window counts, down to its bottom. Nothing changes on a WordPress client or on the client's side.</li></ul>",
   "revoked": []
 }
