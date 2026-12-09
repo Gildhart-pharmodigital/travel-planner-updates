@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.0",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.0.zip",
+  "version": "1.16.1",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.1.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-08",
-  "sha256": "26f61866f49fea025a016e08f0450022bfbf5ff698fc14d0b789b7e19248ee7b",
-  "size": 696304,
-  "changelog": "<ul><li>The reminder under a far-off flight date now leads with email, where the pharmacy has email reminders switched on: \"Email me a reminder\" is the first button, filled in the planner's dark colour, and \"Add to my calendar\" and \"Google Calendar\" sit beside it as one smaller, outlined choice. On a phone, email is a full-width button with the two calendars as one row below it. Before, \"Email me\" was the last of three identical outlined buttons. A site without email reminders shows the two calendars as before.</li><li>The reminder's opening words now lead with when it comes: \"Not ready to book? We'll remind you in time. On Tuesday 9 February 2027, eight weeks before you fly, we'll remind you to book your travel consultation. That's in good time: the NHS recommends getting travel health advice at least 4 to 6 weeks before you travel.\" (the day and the weeks are the visitor's own trip). Before, it opened \"Not booking today?\". It still names no vaccine, dose or price.</li><li>The form, its two boxes (the second never ticked for anyone), the emails and the calendar entries are unchanged.</li></ul>",
+  "released": "2026-12-09",
+  "sha256": "c9aa40df95dba8f4c6e405dec4c229f6f2f140c3a22dc12b0c08a4024afbd9e1",
+  "size": 696728,
+  "changelog": "<ul><li>The licence line on Travel Planner &gt; Settings now says the same as the Updates note below it. It says \"Each new version installs itself\" only where one will: the site takes Gildhart's updates, WordPress on the site may install updates by itself, and \"Install each new version by itself\" is ticked. Where the host has turned WordPress's own updating off, or the box is unticked, it says \"Each new version waits in Dashboard › Updates to be installed.\" A site that takes no updates from Gildhart is told nothing about installing. Before, it always said \"Each new version installs itself\", even on Malvern Travel Clinic, whose host installs nothing by itself.</li></ul>",
   "revoked": []
 }
