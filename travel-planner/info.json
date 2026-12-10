@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.4",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.4.zip",
+  "version": "1.16.5",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.5.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-10",
-  "sha256": "72c26ad87f71c501d77296adf857454b1814ebb1ebe3a001ac9273129e5b2231",
-  "size": 697594,
-  "changelog": "<ul><li>A jump to the planner, and a link that opens it at a country (<code>?going=kenya</code>), now land below a site's fixed or sticky header even when that header is not a <code>&lt;header&gt;</code> element. A page builder's header is often a plain box: on Malvern Travel Clinic (Avada) it is a container fixed at the top of the window, 188px tall on a laptop and 176px on a phone, and the planner looked only at <code>&lt;header&gt;</code> and <code>[data-gtp-header]</code>, found nothing, and landed \"Where are you going?\" and the trip card under it. The planner now also looks at whatever is fixed or sticky under the top quarter of the window, leaving itself out, and measures it the same way as before (from 1.15.1: a header that starts in the top quarter counts, down to its foot; a sticky one where it sticks). The same on a site that is not WordPress (<code>embed.js</code>). <code>data-gtp-header</code> still marks a header by hand and is no longer needed for a fixed or sticky one.</li></ul>",
+  "sha256": "7af8444b1abc2163dbb99c7ce839a931f27c191d320d01a579745a675d034e95",
+  "size": 697936,
+  "changelog": "<ul><li>A jump to the planner now lands below a header that the theme fixes at the top only after the page has loaded. 1.16.4 measured the header once, as the planner started, and on Malvern Travel Clinic Avada's own script fixes its header a moment later: the planner measured nothing (0px), so the page's \"Check which vaccines you need\" button and a jump to <code>#trip-planner</code> still landed \"Where are you going?\" under the 188px header (176px on a phone). A link that opens the planner at a country (<code>?going=kenya</code>) already measured again before it scrolled, and landed clear. The planner now measures again after the page loads, as the page scrolls, as a link jumps to it and when the address jumps to it, so a header fixed late, or fixed only once the page scrolls, is counted as well.</li></ul>",
   "revoked": []
 }
