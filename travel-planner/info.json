@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.3",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.3.zip",
+  "version": "1.16.4",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.4.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-09",
-  "sha256": "076e864b4070882343132374077816ee50774f01144620dd485c2fba65984da8",
-  "size": 696855,
-  "changelog": "<ul><li>A vaccine's note now agrees with its tier. Each vaccine had one sentence on every card, whatever TravelHealthPro lists it under for that country, and two of them said it is for most travellers: typhoid (\"Recommended for most trips to …\") and hepatitis A (\"Recommended for most people going to … who haven't had it before\"). Where a country lists either vaccine for some travellers, its card said \"Some travellers\" above a note that said most: 124 cards, typhoid on 70 countries and hepatitis A on 54 (Thailand's typhoid, seen on two live planners on 9 December 2026). Those 124 notes now read, in our own words: - typhoid: \"Spread through food and water. Worth considering for a longer stay, staying with family or friends, or eating and drinking away from the tourist trail in Thailand.\" (the country's own name on each card) - hepatitis A: \"Worth considering if you haven't had it before, especially for a longer stay, staying with family or friends, or eating and drinking away from the tourist trail. It spreads through food and water.\"</li><li>A country that lists typhoid or hepatitis A for most travellers keeps its note as it was (104 and 144 cards). No other note, tier, certificate or malaria line changes, and the cards keep the day they were read (11 November 2026). The country guides say the same, from the same pack.</li></ul>",
+  "released": "2026-12-10",
+  "sha256": "72c26ad87f71c501d77296adf857454b1814ebb1ebe3a001ac9273129e5b2231",
+  "size": 697594,
+  "changelog": "<ul><li>A jump to the planner, and a link that opens it at a country (<code>?going=kenya</code>), now land below a site's fixed or sticky header even when that header is not a <code>&lt;header&gt;</code> element. A page builder's header is often a plain box: on Malvern Travel Clinic (Avada) it is a container fixed at the top of the window, 188px tall on a laptop and 176px on a phone, and the planner looked only at <code>&lt;header&gt;</code> and <code>[data-gtp-header]</code>, found nothing, and landed \"Where are you going?\" and the trip card under it. The planner now also looks at whatever is fixed or sticky under the top quarter of the window, leaving itself out, and measures it the same way as before (from 1.15.1: a header that starts in the top quarter counts, down to its foot; a sticky one where it sticks). The same on a site that is not WordPress (<code>embed.js</code>). <code>data-gtp-header</code> still marks a header by hand and is no longer needed for a fixed or sticky one.</li></ul>",
   "revoked": []
 }
