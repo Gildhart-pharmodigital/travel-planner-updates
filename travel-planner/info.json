@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.6",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.6.zip",
+  "version": "1.16.7",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.7.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-10",
-  "sha256": "3579e83321d37842f0f16231c3de3324e9867a9ab04ea55fffec0ddc79a5627b",
-  "size": 698536,
-  "changelog": "<ul><li>Guidance read 10 December 2026: 6 clinical changes. Every card now shows that date. All 262 country pages were read, and none was refused. - Cameroon, Côte d'Ivoire and Djibouti: polio is no longer listed for some travellers. - Syria: polio is now listed for some travellers. - Israel: no yellow fever certificate is needed. Its page says there are no certificate requirements under the International Health Regulations; the card said one \"can be asked for on arrival\". November's reading was not kept, so whether their page changed or that line was misread the way Laos's was cannot now be told. - Laos: no yellow fever certificate is needed. TravelHealthPro's guidance did not change: since 11 November the card had wrongly said one \"can be asked for on arrival\", because its certificate section, which is about polio, was read as a yellow fever one. Its page says there are no other certificate requirements.</li><li>TravelHealthPro now calls Nauru \"Naoero\" and the Bahamas \"The Bahamas\", and has moved both pages, to <code>naoero</code> and <code>the-bahamas</code>. Each card keeps its address on every site (<code>?going=nauru</code>, <code>?going=bahamas</code>, guide pages and look-ups are unchanged), links to their page where it is now, and is still found by its old name. An outbreak notice they file at the new address shows on the card.</li><li>The reader of their pages: their page titles changed this month (\"Spain Travel Health Advice &amp; Vaccine Recommendations - NaTHNaC\"), and the country's name is now read from either form; a name with the title's words in it stops the build. A yellow fever certificate is read only from a certificate section that names yellow fever (Syria's, about polio alone, would otherwise have asked for one). Both are checked by <code>tests/checks/reader.py</code>, now part of every pull request's checks.</li></ul>",
+  "released": "2026-12-11",
+  "sha256": "67b7fd43a12b492a3e719fc2fa53d5705f3efd5f183c57abb285ea3c50bd7a9d",
+  "size": 698805,
+  "changelog": "<ul><li>A link that opens the planner at a country (<code>?going=kenya</code>) now lands below the header every time, not only when the theme is quick. On Malvern Travel Clinic, the day after 1.16.5, the live check found the card landing clear on one run and under the 188px header on the next: Avada's own script fixes its header a moment after the page loads, sometimes before the planner has scrolled to the card and sometimes after. The planner now looks at the header again for three seconds after any jump to it (the country link, the page's button, a jump in the address), and if the header has grown in that time, makes the jump again so it lands clear.</li></ul>",
   "revoked": []
 }
