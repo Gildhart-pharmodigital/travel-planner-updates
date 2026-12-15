@@ -1,13 +1,13 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.8",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.8.zip",
+  "version": "1.16.9",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.9.zip",
   "requires": "6.0",
   "requires_php": "7.4",
-  "released": "2026-12-14",
-  "sha256": "c118fe8761bbe355135cb61f8bece7b4fa08052c0b35cc4eabeaf2763378f109",
-  "size": 699922,
-  "changelog": "<ul><li>A link that opens the planner at a country (<code>?going=kenya</code>), and a jump to the planner, now land where they should even when the page above the planner settles to another height just after the jump. On Miles Pharmacy's page, on a phone, the planner scrolled to the card while the page was still loading, the hero above it then settled 33px shorter, and the card landed above the top of the window (33px on one run, 96px on another), with no header at all. 1.16.7 made the jump again only when a header grew. For the same three and a half seconds after a jump, the planner now also looks at where the card is, and once the page has stopped scrolling, if it is no longer just below the header, makes the jump again. It never does once the visitor has scrolled, touched, clicked or pressed a key: from then on the page is theirs.</li><li>The same on a site that is not WordPress (<code>embed.js</code>): the client's page watches where the card is for three and a half seconds after it scrolls to it, and brings it back below the header if the page above settles or the header grows. A scroll, touch, click or key in the planner or on the page ends the watch.</li></ul>",
+  "released": "2026-12-15",
+  "sha256": "ced39da9e09cda21804a5ae58dba53db170c43bc24d536dc9db2231a92072128",
+  "size": 699991,
+  "changelog": "<ul><li>\"Send a test email\" on Travel Planner &gt; Email now carries \"Replies go to\" as its Reply-To, as every email to a visitor already does. On Miles Pharmacy's and Ricky's first tests (14 December 2026) both arrived in the inbox with SPF, DKIM and DMARC passing but no Reply-To, so the test could not show where a visitor's reply would go. The emails visitors get were not affected.</li></ul>",
   "revoked": []
 }
