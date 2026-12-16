@@ -1,13 +1,15 @@
 {
-  "name": "Travel Planner by Gildhart",
-  "slug": "gildhart-travel-planner",
-  "version": "1.16.9",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.9.zip",
-  "requires": "6.0",
-  "requires_php": "7.4",
-  "released": "2026-12-15",
-  "sha256": "ced39da9e09cda21804a5ae58dba53db170c43bc24d536dc9db2231a92072128",
-  "size": 699991,
-  "changelog": "<ul><li>\"Send a test email\" on Travel Planner &gt; Email now carries \"Replies go to\" as its Reply-To, as every email to a visitor already does. On Miles Pharmacy's and Ricky's first tests (14 December 2026) both arrived in the inbox with SPF, DKIM and DMARC passing but no Reply-To, so the test could not show where a visitor's reply would go. The emails visitors get were not affected.</li></ul>",
-  "revoked": []
+    "name": "Travel Planner by Gildhart",
+    "slug": "gildhart-travel-planner",
+    "version": "1.16.9",
+    "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.9.zip",
+    "requires": "6.0",
+    "requires_php": "7.4",
+    "released": "2026-12-15",
+    "sha256": "ced39da9e09cda21804a5ae58dba53db170c43bc24d536dc9db2231a92072128",
+    "size": 699991,
+    "changelog": "<ul><li>\"Send a test email\" on Travel Planner &gt; Email now carries \"Replies go to\" as its Reply-To, as every email to a visitor already does. On Miles Pharmacy's and Ricky's first tests (14 December 2026) both arrived in the inbox with SPF, DKIM and DMARC passing but no Reply-To, so the test could not show where a visitor's reply would go. The emails visitors get were not affected.</li></ul>",
+    "revoked": [
+        "0388bc3a"
+    ]
 }
