@@ -1,14 +1,14 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.10",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.10.zip",
+  "version": "1.16.11",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.11.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-18",
-  "sha256": "7365ee8d5385be297e4c389d627295f4c96dfbbe8f3ebfead23134330cc82709",
-  "size": 700013,
-  "changelog": "<ul><li>Chikungunya no longer has a day to start by, on the cards or in the country guides. The 88 cards that list it said to have it at least 30 days before travel: with a flight date, \"Start by\" a day 30 days before it, or, nearer the flight, \"Needs 30 days before you travel, so ask us what’s still possible.\"; each guide said \"Start at least 30 days before you travel\". The 30 days belonged to the live chikungunya vaccine, whose UK licence the MHRA revoked in October 2026. The one chikungunya vaccine now licensed in the UK is the non-live vaccine, one dose from 12 years, and neither TravelHealthPro's chikungunya page nor the Green Book's chikungunya chapter (December 2026) sets a minimum time before travel, so the card gives none rather than a figure of our own. Its price, tier and note, every other vaccine, and the day the cards were read are unchanged.</li></ul>",
+  "sha256": "480ce20cb3f127514c03651e155b6cc5a17ef50c8c3a9f8667ed57d315149039",
+  "size": 700255,
+  "changelog": "<ul><li>\"Send a test email\" on Travel Planner &gt; Email now goes to the address typed in the box beside it, which is kept for next time; with no address given it still goes to the site's admin address. On Malvern Travel Clinic (18 December 2026) the admin address was someone else's inbox, so whether the test landed in the inbox or in spam could not be seen by the person setting it up. Removing the plugin removes the kept address. The emails visitors get are not affected.</li></ul>",
   "revoked": [
     "0388bc3a"
   ]
