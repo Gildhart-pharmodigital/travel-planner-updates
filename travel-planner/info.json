@@ -1,14 +1,14 @@
 {
   "name": "Travel Planner by Gildhart",
   "slug": "gildhart-travel-planner",
-  "version": "1.16.11",
-  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.11.zip",
+  "version": "1.16.12",
+  "package": "https://raw.githubusercontent.com/Gildhart-pharmodigital/travel-planner-updates/main/travel-planner/gildhart-travel-planner-1.16.12.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "released": "2026-12-18",
-  "sha256": "480ce20cb3f127514c03651e155b6cc5a17ef50c8c3a9f8667ed57d315149039",
-  "size": 700255,
-  "changelog": "<ul><li>\"Send a test email\" on Travel Planner &gt; Email now goes to the address typed in the box beside it, which is kept for next time; with no address given it still goes to the site's admin address. On Malvern Travel Clinic (18 December 2026) the admin address was someone else's inbox, so whether the test landed in the inbox or in spam could not be seen by the person setting it up. Removing the plugin removes the kept address. The emails visitors get are not affected.</li></ul>",
+  "sha256": "5a26d82671ba003e3d560f7c44a8e9580448b8f5e33c93fcf3425e0128fffa61",
+  "size": 703354,
+  "changelog": "<ul><li>The two emails a visitor gets are redesigned (Drew, 18 December 2026: the old confirmation \"almost encourages the user to unsubscribe\" and \"looks very basic\"). Mock-ups in Malvern Travel Clinic's brand were approved first. - \"You're all set for &lt;country&gt;\" (was \"Your reminder is set: travel consultation for &lt;country&gt;\"): the trip leads, in a band in the email colour, with the flight date and how many weeks to go; then a three-step timeline (the reminder set today, the day of the reminder, the day they fly), the NHS's advice to get travel health advice at least 4 to 6 weeks before travel, a full-width button to book, and the pharmacy's numbers as buttons that call them. What is kept, and the links to cancel, unsubscribe and delete everything, are all still there, word for word, in the small print at the foot, no longer the second paragraph. - The reminder, \"&lt;country&gt; is 8 weeks away: time to book your travel consultation\" (was \"Time to book your travel consultation for &lt;country&gt;\"): a round counter of the weeks to go beside the country, the same booking and call buttons, the link to what the UK guidance lists for the country, and the small print at the foot. - Both open \"Hi &lt;name&gt;,\" and close with a line from the pharmacy; each has a line for the inbox's preview. They still name no vaccine, dose or price, and the words are the same on every site; the logo and the two colours are each site's own. A long country name is set smaller, and on a phone the counter stands above the country.</li><li>Travel Planner &gt; Email has \"Send the samples\": both emails, for a made-up trip to Kenya, as a visitor gets them, through Brevo, to the address typed beside the button, each subject starting \"Sample:\", so a pharmacy can see what its visitors receive. Nothing is kept, and their links go to the site's home page.</li></ul>",
   "revoked": [
     "0388bc3a"
   ]
